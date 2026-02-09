@@ -1,0 +1,30 @@
+Medio,Objetivo,Estrategia,Segmentación,Tipo de compra*,Nomenclatura
+Facebook & Instagram,Tráfico al sitio web,Facebook & Instagram - Tráfico,Remarketing & Lookalike,CPC,FB-Facebook-Trafico-Mix
+Facebook & Instagram,Alcance,Facebook & Instagram - Alcance,Prospecting,CPM,FB-Facebook-Alcance-Intereses
+Facebook & Instagram,Alcance,Facebook & Instagram - RNF,Prospecting,CPM,FB-Facebook-R&F-Intereses
+Facebook & Instagram,Conversión,Facebook & Instagram - DPA,Remarketing,CPC,"Ya no existe, se migran a estrategia conversión/advantage"
+Facebook & Instagram,Conversión,Facebook & Instagram - DABA,Prospecting,CPC,"Ya no existe, se migran a estrategia conversión/advantage"
+Facebook & Instagram,Conversión,Facebook & Instagram - Conversión,"Advantage (RMKT, Lookalike e intereses)",CPC,FB-Facebook-Conversion-Advantage
+Google Ads,Tráfico al sitio web,Google Search,Keywords,CPC,GG-Search-Trafico-Brand_Cat
+Google Ads,Alcance,Google Youtube,Mix Audience,CPV,GG-Youtube-Alcance-Mix
+Google Ads,Conversión,Google Demand Gen,Mix Audience,CPC,GG-Demand-Conversion-Mix
+Google Ads,Conversión,Google Performance Max,Feed de productos,CPC,GG-Pmax-Conversion-Smart
+Google Ads,Conversión,Google Shopping,Feed de productos,CPC,GG-Shopping-Trafico-Generico
+Google Ads,Tráfico al sitio web,Google Display,Mix Audience,CPC,GG-Display-Trafico-Mix
+Tik Tok,Tráfico al sitio web,Tik Tok Tráfico,Mix Audience,CPC,TT-Tiktok-Trafico-Mix
+Tik Tok,Alcance,Tik Tok Alcance,Mix Audience,CPM,TT-Tiktok-Alcance-Abierto
+Tik Tok,Conversion,Tik Tok Conversion,Mix Audience,CPC,TT-TikTok-Conversion-Mix
+Tik Tok,Tráfico al sitio web,Tik Tok Pangle,Mix Audience,CPC,TT-Tiktok-Trafico-Pangle
+Tik Tok,Alcance,Tik Tok Reach (R&F),Mix Audience,CPC,TT-Tiktok-Reach-Mix
+RTB House,Conversion,RTB Conversion,Mix Audience,CPC,RH-Banner-Conversion-Dinamico
+RTB House,Alcance,RTB Alcance,Mix Audience,CPM,RH-Banner-Alcance-Dinamico
+Spotify,Alcance,Spotify Alcance,Mix Audience,CPM,SY-Display-Alcance-Abierto
+,,,,,
+,,,,,
+,,,,,
+Servicio,Nomenclatura,,,,
+Sponsored Products,SA-Patrocinado-Trafico-Abierto,,,,
+Sponsored Brands,SB-Patrocinado-Trafico-Abierto,,,,
+Banners Graficas,AM-Banners-Trafico-Prospecting,Revisar,,,
+Banners Video,AM-Video-Trafico-Prospecting,Revisar,,,
+Banner Menú,APP-Trafico-Prospecting,,,,
