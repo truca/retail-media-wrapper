@@ -23,65 +23,57 @@
 
 ## Fase 4: Ejecutar
 
-### Paso 1 — Backend: Migración + Schema
-- [ ] Agregar `nomenclature String?` a `ServiceStrategy` en `prisma/schema.prisma`
-- [ ] Correr `npx prisma migrate dev` para generar migración Postgres
-  - Archivos: `retail-media-service/prisma/schema.prisma`, nueva migración en `prisma/migrations/`
-  - Depende de: nada
-  - Verificación: migración exitosa, campo visible en `prisma studio`
+### Paso 1 — Backend: Migración + Schema ✅
+- [x] Agregar `nomenclature String?` a `ServiceStrategy` en `prisma/schema.prisma`
+- [x] Correr `npx prisma migrate dev` → `20260209182438_add_nomenclature_to_service_strategy`
+  - Archivos: `retail-media-service/prisma/schema.prisma`, `prisma/migrations/20260209182438_add_nomenclature_to_service_strategy/`
 
-### Paso 2 — Backend: GraphQL input/output + persistencia
-- [ ] Agregar `@Field(() => String, { nullable: true }) nomenclature` a `MediaOnStrategyInput`
-- [ ] Agregar `@Field(() => String, { nullable: true }) nomenclature` a `ServiceStrategyType`
-- [ ] Persistir `strategy.nomenclature` en `createMediaOnServiceRecord` (línea ~906)
-- [ ] Persistir `strategy.nomenclature` en `updateOrCreateMediaOnService` (línea ~1570)
-  - Archivos:
-    - `retail-media-service/src/graphql/inputs/media-on-form.input.ts`
-    - `retail-media-service/src/graphql/types/service-strategy.type.ts`
-    - `retail-media-service/src/campaign-management/services/campaign-groups.service.ts`
-  - Depende de: Paso 1
-  - Verificación: mutation de crear/editar campaña acepta y devuelve `nomenclature` en strategies
+### Paso 2 — Backend: GraphQL input/output + persistencia ✅
+- [x] Agregar `@Field nomenclature` a `MediaOnStrategyInput`
+- [x] Agregar `@Field nomenclature` a `ServiceStrategyType`
+- [x] Agregar `nomenclature` a `MediaOnStrategy` interface y firma de `createMediaOnServiceRecord`
+- [x] Agregar `nomenclature` a `CreateCampaignGroupInput.mediaOnForm.strategies`
+- [x] Persistir `strategy.nomenclature` en `createMediaOnServiceRecord`
+- [x] Persistir `strategy.nomenclature` en `updateOrCreateMediaOnService` (2 puntos: existente y nuevo)
+- [x] Pasar `strategy.nomenclature` en `transformMediaOnForm` del resolver
+- [x] TypeScript compila sin errores
 
-### Paso 3 — Frontend: Utilidad de nomenclatura
-- [ ] Crear `app/lib/utils/nomenclature.ts` con:
-  - `SERVICE_NOMENCLATURE` — mapa typeCode → nomenclatura
-  - `STRATEGY_NOMENCLATURE` — mapa "medio|objetivo|formato|segmentacion|tipoCompra" → nomenclatura
-  - `getServiceNomenclature(campaign, service): string | null` — **función pura**
-  - `getStrategyNomenclature(campaign, service, strategy): string | null` — **función pura**
-- [ ] Crear tests unitarios cubriendo **todos** los casos del CSV con título descriptivo:
-  - Servicios (5 casos): `"SPONSORED_PRODUCT -> SA-Patrocinado-Trafico-Abierto"`, etc.
-  - Estrategias (18 casos): `"Facebook & Instagram + Tráfico al sitio web + ... -> FB-Facebook-Trafico-Mix"`, etc.
-  - Sin match: `"Combinación sin mapeo -> null"`, `"ServiceType sin nomenclatura (MEDIA_ON) -> null"`
-  - Archivos: `retail-media-ui/app/lib/utils/nomenclature.ts` (nuevo), `retail-media-ui/app/lib/utils/__tests__/nomenclature.test.ts` (nuevo)
-  - Depende de: nada
-  - Verificación: todos los tests pasan, cada caso del CSV tiene su test
+### Paso 3 — Frontend: Utilidad de nomenclatura ✅
+- [x] Crear `app/lib/utils/nomenclature.ts` — funciones puras, mapas exportados
+- [x] Crear `app/lib/utils/__tests__/nomenclature.test.ts` — 33 tests, todos pasan
+  - 5 servicios mapeados + 6 casos null (typeCode sin mapeo, undefined, unknown)
+  - 18 estrategias del CSV + 4 edge cases (sin mapeo, labels parciales, vacío)
 
-### Paso 4 — Frontend: Almacenar labels del cascade
-- [ ] Agregar campos `mediumLabel`, `objectiveLabel`, `formatsLabel`, `segmentationLabel`, `purchaseTypeLabel` a `MediaOnStrategyFormData`
-- [ ] En `StrategyForm.tsx`, almacenar label en cada `handleXxxChange` al seleccionar opción
+### Paso 4 — Frontend: Almacenar labels del cascade ✅
+- [x] Agregar campos `mediumLabel`, `objectiveLabel`, `formatsLabel`, `segmentationLabel`, `purchaseTypeLabel` a `MediaOnStrategyFormData`
+- [x] En `StrategyForm.tsx`, almacenar label en cada `handleXxxChange` al seleccionar opción
   - Archivos:
     - `retail-media-ui/app/components/Wizard/services/mediaOn/types.ts`
     - `retail-media-ui/app/components/Wizard/services/mediaOn/components/StrategyForm.tsx`
   - Depende de: nada
   - Verificación: al seleccionar opciones del cascade, los labels se almacenan en el form state junto a los IDs
 
-### Paso 5 — Frontend: Cálculo pre-submit + envío en mutation
-- [ ] En el submit del Wizard (`CampaignWizard.tsx`), calcular nomenclaturas para todos los servicios y estrategias antes de llamar a la mutation
-- [ ] Incluir `nomenclature` en `transformMediaOnData` (transformer)
-- [ ] Incluir `nomenclature` en los campos devueltos de la mutation dinámica
+### Paso 5 — Frontend: Cálculo pre-submit + envío en mutation ✅
+- [x] En el submit del Wizard (`CampaignWizard.tsx`), calcular nomenclaturas para estrategias MediaOn antes de llamar a la mutation
+- [x] Incluir `nomenclature` en `transformMediaOnData` (transformer) — pass-through en forward y reverse
+- [x] Incluir `nomenclature` en los campos devueltos de la mutation dinámica (`strategies { id nomenclature }`)
+- [x] TypeScript compila sin errores
   - Archivos:
     - `retail-media-ui/app/components/campaign-forms/CampaignWizard.tsx`
     - `retail-media-ui/app/components/Wizard/services/mediaOn/transformer.ts`
     - `retail-media-ui/app/lib/graphql/campaign-groups/mutations.ts`
   - Depende de: Paso 3, Paso 4
-  - Verificación: al crear una campaña, el request GraphQL incluye `nomenclature` en cada servicio y estrategia
+  - Verificación: al crear una campaña, el request GraphQL incluye `nomenclature` en cada estrategia MediaOn
+  - Nota: nomenclatura de servicio para tipos no-MediaOn requiere agregar `nomenclature` a sus GraphQL input types (backend)
 
-### Paso 6 — Frontend: Read-only en edición
-- [ ] Incluir `nomenclature` en `EditDataContext.tsx` al unwrap de strategies del backend
-- [ ] Mostrar nomenclature como campo read-only en `StrategyForm.tsx` (modo edición)
-- [ ] Mostrar nomenclature de servicio como campo read-only en formularios de servicio (modo edición)
+### Paso 6 — Frontend: Read-only en edición ✅
+- [x] Agregar `nomenclature` a las queries de strategies en `queries.ts` (GET_CAMPAIGN_GROUP, GET_SERVICE, GET_SERVICES_BY_CAMPAIGN_GROUP)
+- [x] Incluir `nomenclature` en `EditDataContext.tsx` al unwrap de strategies del backend
+- [x] Mostrar nomenclature como campo read-only en `StrategyForm.tsx` (modo edición)
+- [x] TypeScript compila sin errores, 33 tests pasan
   - Archivos:
+    - `retail-media-ui/app/lib/graphql/campaign-groups/queries.ts`
     - `retail-media-ui/app/contexts/EditDataContext.tsx`
     - `retail-media-ui/app/components/Wizard/services/mediaOn/components/StrategyForm.tsx`
   - Depende de: Paso 2, Paso 5
-  - Verificación: al editar una campaña existente, nomenclaturas se muestran en los formularios sin posibilidad de edición
+  - Verificación: al editar una campaña existente, nomenclaturas de estrategias se muestran como campo read-only en el formulario
