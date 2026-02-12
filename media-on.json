@@ -1,0 +1,726 @@
+[
+    {
+        "id": "787a89b4-7879-4133-9cf0-8d92a25466ee",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "9394ee97-7d71-4870-99f8-170050cc4aa1",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"alcance\",\"strategyId\":\"facebook-instagram-alcance\",\"segmentationId\":\"prospecting\",\"purchaseTypeId\":\"cpm\"}"
+    },
+    {
+        "id": "5d9700bd-c4d5-4d1b-9038-b4332be7e82d",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"alcance\",\"strategyId\":\"facebook-instagram-alcance\",\"segmentationId\":\"prospecting\",\"purchaseTypeId\":\"cpm\"}"
+    },
+    {
+        "id": "453f5c27-fca0-4001-8087-07816b220728",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "5ebde472-eb33-497c-89a6-67b11949938f",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "f42fea00-b277-4340-9139-30d6b5f953e8",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "4c4c4a0b-c5b0-45b2-9e50-afb1998bc17c",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "ba1ed4a4-f9a7-4ae4-b93f-ea0c27e26b78",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"conversion\",\"strategyId\":\"facebook-instagram-conversion\",\"segmentationId\":\"advantage-rmkt-lookalike-e-intereses\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "ac2b742d-5349-4d87-854c-342ae853f116",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "60c2b45c-b534-4ca1-87ee-3b9b62d0e03e",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "526bfa79-0375-4c24-87e9-c5ae8b929ff2",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "3ce2d237-1e92-4d9c-9d02-e0ea1427f17a",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "f51e43c1-3a68-4936-b102-7ca3af11948a",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "a4604a05-0e2d-49d7-b978-c4f97899b31c",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"alcance\",\"strategyId\":\"facebook-instagram-alcance\",\"segmentationId\":\"prospecting\",\"purchaseTypeId\":\"cpm\"}"
+    },
+    {
+        "id": "8dba7711-4ccb-4c0d-bc3d-29074f3acbb1",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"alcance\",\"strategyId\":\"facebook-instagram-alcance\",\"segmentationId\":\"prospecting\",\"purchaseTypeId\":\"cpm\"}"
+    },
+    {
+        "id": "cb5b28a6-b35e-4791-bae0-1eba9196aa45",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"conversion\",\"strategyId\":\"facebook-instagram-conversion\",\"segmentationId\":\"advantage-rmkt-lookalike-e-intereses\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "98383006-2685-4bf3-a2f6-d73f41fe16fd",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "e2062662-37c5-4e72-a711-d335323e9393",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"alcance\",\"strategyId\":\"facebook-instagram-alcance\",\"segmentationId\":\"prospecting\",\"purchaseTypeId\":\"cpm\"}"
+    },
+    {
+        "id": "8885a114-6542-4caf-bee2-d121a5313cf4",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"alcance\",\"strategyId\":\"facebook-instagram-alcance\",\"segmentationId\":\"prospecting\",\"purchaseTypeId\":\"cpm\"}"
+    },
+    {
+        "id": "5b8412c8-bfba-4410-9dea-49cce653a191",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"alcance\",\"strategyId\":\"facebook-instagram-alcance\",\"segmentationId\":\"prospecting\",\"purchaseTypeId\":\"cpm\"}"
+    },
+    {
+        "id": "60378fc4-f9ec-4ec8-9373-5c70f6d824cc",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "7f1aaeeb-aa0f-409a-a469-f7a9e2714dab",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"conversion\",\"strategyId\":\"facebook-instagram-conversion\",\"segmentationId\":\"advantage-rmkt-lookalike-e-intereses\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "7e9b3472-797d-4c3e-b107-c35bf09640e1",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"conversion\",\"strategyId\":\"facebook-instagram-conversion\",\"segmentationId\":\"advantage-rmkt-lookalike-e-intereses\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "227d3ffd-0ca8-40b9-9701-22a4d469da0f",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "54ada711-4a5b-4539-9c4f-0775e34beb3a",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "b7542659-982e-41d7-8c2a-503a54079a48",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"conversion\",\"strategyId\":\"facebook-instagram-conversion\",\"segmentationId\":\"advantage-rmkt-lookalike-e-intereses\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "da3a2c5e-e2d9-4142-babe-fafa8b5df427",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "945b9508-9f9c-4583-a5b2-f430426b506e",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "dd19a996-155a-4cc8-b8eb-4378bf4ee68c",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "7502c505-0831-4b6f-a9e0-005a5aea6386",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "68e476c0-32e6-415d-adee-fde2ecc740f3",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "f8edb2fb-4069-49ff-a938-9072356645d5",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "93c7084c-d546-47a5-82df-33d9958c9843",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "e9ad9fec-f070-4458-9617-cfd1a5c06c33",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "ea025de8-c559-4e1c-b150-46289f94bbd7",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "21be7cfc-749e-4261-963d-f9995dedec1d",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "f1660e88-5824-4fc2-9dcd-f0f7cb751688",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "27b22c08-af3f-44eb-85eb-cb2434d0c2bf",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"conversion\",\"strategyId\":\"facebook-instagram-conversion\",\"segmentationId\":\"advantage-rmkt-lookalike-e-intereses\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "151c0c01-4ccf-4d61-bd2d-1b40ffe1ac2c",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "a8e13461-d6d9-492e-944f-ad65aff37b32",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"conversion\",\"strategyId\":\"facebook-instagram-conversion\",\"segmentationId\":\"advantage-rmkt-lookalike-e-intereses\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "2cc3afe8-fcbe-43a9-aa7d-5cffbe36e200",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "b742a547-43ef-4ade-89b1-722a6a1a583a",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "154e91bd-e162-4403-a78c-12095db2d825",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"alcance\",\"strategyId\":\"facebook-instagram-alcance\",\"segmentationId\":\"prospecting\",\"purchaseTypeId\":\"cpm\"}"
+    },
+    {
+        "id": "6107a256-2f22-492c-9db0-34a61dccd736",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"conversion\",\"strategyId\":\"facebook-instagram-conversion\",\"segmentationId\":\"advantage-rmkt-lookalike-e-intereses\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "4769d1f7-7cb9-4052-ad5f-a11fd3d4e880",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "71166456-fc08-4370-ba25-5963ef324427",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"conversion\",\"strategyId\":\"facebook-instagram-conversion\",\"segmentationId\":\"advantage-rmkt-lookalike-e-intereses\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "f25f5b87-4f3d-4893-90a6-47c69b76668b",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "d78aa1f8-c866-4670-8c4f-91c7c5ff42e9",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "98cbf6d8-3b48-4c62-90ac-28b785ed7ae8",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "5e7eed70-064e-4f82-b665-0decb9b34b84",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "79c9a315-4e3b-46fa-9d53-0b7dbab3e6d0",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"alcance\",\"strategyId\":\"facebook-instagram-alcance\",\"segmentationId\":\"prospecting\",\"purchaseTypeId\":\"cpm\"}"
+    },
+    {
+        "id": "6193a60f-5967-42bb-92eb-271621004128",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "7b88cc32-2072-4b1b-aa27-40100d726ba4",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "d85f304e-08aa-4968-a631-bf20bd5dcbfa",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"alcance\",\"strategyId\":\"facebook-instagram-alcance\",\"segmentationId\":\"prospecting\",\"purchaseTypeId\":\"cpm\"}"
+    },
+    {
+        "id": "b919d5e0-ce98-4e15-9169-eec32b311edc",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"conversion\",\"strategyId\":\"facebook-instagram-conversion\",\"segmentationId\":\"advantage-rmkt-lookalike-e-intereses\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "2d58094f-63a3-464d-8226-cfd9e733b0cf",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "c6e722a0-6a73-4bba-82ba-5af29d7614c0",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "e086d148-5100-4b1b-b9ca-e36ea35a0a13",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "529ef302-88f1-41db-a64f-5d80e543ea96",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "965d8043-aa18-413a-a7c2-9fc8bd57a3c7",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "b12d3f05-4803-46ee-8c1f-d9f84adaf793",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"conversion\",\"strategyId\":\"facebook-instagram-conversion\",\"segmentationId\":\"advantage-rmkt-lookalike-e-intereses\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "08a99b0c-0dd3-4c60-b6f1-97aebcb57281",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "c4211640-5d47-461b-a755-1a25c6b505c2",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "ffc58992-6290-40e3-aed7-fe9065d686b9",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "d2bf244f-8a08-481b-b13b-a4b3ae8fece4",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"conversion\",\"strategyId\":\"facebook-instagram-conversion\",\"segmentationId\":\"advantage-rmkt-lookalike-e-intereses\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "39d5804a-9835-40d2-919f-724269b71ab9",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "880da521-ce20-4587-a5cb-322032e1658f",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "db6f30c5-46b7-4eb3-b9d6-3433ef3abea5",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "bb0f0c74-8c1d-4f9f-b296-a8cc948309b9",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "ce190502-e065-4f4c-8366-5c134f1a619a",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"conversion\",\"strategyId\":\"facebook-instagram-conversion\",\"segmentationId\":\"advantage-rmkt-lookalike-e-intereses\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "c32d892e-9abf-4f73-bb65-19f1554bf40a",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "adbc9960-dc56-4240-a37b-b1301ee2f961",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "9b1b1e1a-52eb-4a90-a20e-c676e2d364bd",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"conversion\",\"strategyId\":\"facebook-instagram-conversion\",\"segmentationId\":\"advantage-rmkt-lookalike-e-intereses\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "cbac477a-b3b0-467c-a068-e82cdfc3a939",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "eb713ef4-ddbf-45ba-b549-092b4106a537",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"alcance\",\"strategyId\":\"facebook-instagram-alcance\",\"segmentationId\":\"prospecting\",\"purchaseTypeId\":\"cpm\"}"
+    },
+    {
+        "id": "3f7b7cba-2e47-4297-8d28-904d089dd5e7",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"alcance\",\"strategyId\":\"facebook-instagram-alcance\",\"segmentationId\":\"prospecting\",\"purchaseTypeId\":\"cpm\"}"
+    },
+    {
+        "id": "0c972bf6-504b-4bbc-9e41-268852950041",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "18a621d3-de37-4182-b44e-69aafca34f2e",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "87c90d2f-c74a-431b-a292-720f2f5067f0",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "a359157e-f112-442e-bc31-0fef26225792",
+        "strategy_data": "{\"mediumId\":\"facebook-instagram\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"facebook-instagram-trafico\",\"segmentationId\":\"remarketing-lookalike\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "be0fb349-f5d2-4f9e-9cfe-cccb7e633fac",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "a8326746-79cc-49ef-87f7-c7b72b4a1691",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "5ba70467-577d-4043-801d-e3ef8d397a88",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "82a0fa97-06ce-444b-b7c4-03377183a29d",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "7fd823f8-90cc-4268-b36a-d6a338ca3c23",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "97c6ccde-000f-4fe4-a517-f7ca75ba098c",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "d25a5400-beff-4370-aca2-5d5625724fbf",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "67c1ae27-72ab-47ac-92aa-066854c46893",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "aafe9b04-655c-4e6c-bc76-4804d59bda5e",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "f52d93ac-a807-479a-bd9f-9d8fd2f3367f",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "121db4bc-7397-4b9a-aada-ba6ccfc0b7fa",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "79c53af3-0fef-4726-846f-d29f8f190257",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "29c6fd96-2983-496f-bef8-e1dd361faa84",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"alcance\",\"strategyId\":\"google-youtube\",\"segmentationId\":\"mix-audience\",\"purchaseTypeId\":\"cpv\"}"
+    },
+    {
+        "id": "234e3677-2465-4c36-bb16-03200618203f",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"google-search\",\"segmentationId\":\"keywords\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "72aded25-3ab0-4beb-8248-edc63a53ae0e",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "7f59ff87-ae78-4430-a054-5fdf8c62b52a",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"alcance\",\"strategyId\":\"google-youtube\",\"segmentationId\":\"mix-audience\",\"purchaseTypeId\":\"cpv\"}"
+    },
+    {
+        "id": "209e5ed2-3600-4d9f-997f-d9d020913728",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"alcance\",\"strategyId\":\"google-youtube\",\"segmentationId\":\"mix-audience\",\"purchaseTypeId\":\"cpv\"}"
+    },
+    {
+        "id": "2a6a7107-f485-4725-881e-04ce2fa06a34",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "b925ed7f-4de7-4303-ba04-77710c819ffa",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "fab46db6-7ce4-47a5-855a-6279718787f3",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "91320a0a-af09-4556-b764-ffcebb950da6",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "b64d0325-74dc-491f-9fcb-9c57987c1345",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "88ad03d3-aa59-4716-bbca-5cd94c45b0ed",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "8cabd476-7706-48ea-8f97-b6c069427917",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "91dffded-9eec-4978-bb19-a6cf6a1d1c28",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "07286d7c-ead9-4e14-91f9-c554119e3fd4",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "76ff0e83-40c0-4ca2-b9d2-b3aa5824f3e9",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "80bd949e-2e81-4037-ac75-6f7c51b8f56b",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "ccbee315-b2c7-4c56-a376-3a9c82b86a4a",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"alcance\",\"strategyId\":\"google-youtube\",\"segmentationId\":\"mix-audience\",\"purchaseTypeId\":\"cpv\"}"
+    },
+    {
+        "id": "9124eb53-96cc-461a-b5c8-5fbda6915dd4",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "4e4d6b83-9517-424b-949a-77cf0d4a11a9",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"google-search\",\"segmentationId\":\"keywords\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "9508acb8-4547-4b65-9fc4-2c013202fd8d",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "3f38bab5-a7ff-41ff-8b6e-7eb787196510",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"google-display\",\"segmentationId\":\"mix-audience\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "656b76eb-57a5-47a0-a395-236162a6a1c9",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "d14369ef-37e4-4e88-b31b-6734a72a7d72",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "ea36421e-f8d4-4c9f-bca5-d2d2fdbdf01d",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "3b588066-4a9c-4bcb-bf48-1673f28a1c2f",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "d0768949-971d-4c16-83e1-c180d539f3b0",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "82d2b845-0f4d-43df-b1f1-60e2e8fc5a55",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "0ede3fc9-5c5f-44b7-a767-56c42ba83aa5",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "b62b04d2-e031-4395-aba4-c23fd06ce73f",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "97518129-01ba-4d13-88c6-bd66a7805405",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "d15cc7a1-4ce9-4e0f-8bd2-3d0c5cf88c71",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "ada2ffa4-ec9f-4cbb-b8dd-ae72ac7f53e9",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "330b7164-a0d2-4640-8d01-06a263b22cee",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"google-search\",\"segmentationId\":\"keywords\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "986336cd-e79b-46c6-b7fc-a492307b0aab",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "ab49d30b-9e09-492e-955f-71e24314a9e6",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "053078b6-c9bb-4d28-b037-a748e8155195",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"google-search\",\"segmentationId\":\"keywords\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "5572a62f-58ff-46ac-8433-3bc03a322cd9",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "1c5d7cc7-49e8-4755-92d1-cf5e865b1b3f",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "949ee6a6-f6ea-475c-9dde-dda793aacac6",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"google-search\",\"segmentationId\":\"keywords\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "c8ea92c1-02d4-431c-b55f-4c0f73e061fb",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "eba2bbce-a04b-49f6-85f0-449a74ca2352",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "0547edea-ab58-4d7f-9e2a-c0a10741996e",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "63a1bfc3-4e9f-4010-8894-d283c5bcffe7",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "751bdbde-4fd6-4471-8a52-2e72feef8146",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "b63c3b76-59eb-4172-abc1-59034bf5b0cb",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "9ef4235f-20ff-4075-b1f2-88e2386dadb6",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "111cb3d2-2a59-4088-bde9-6a8178cf015f",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "10f4c73e-3ae5-4279-b28a-159a22b99a97",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"google-search\",\"segmentationId\":\"keywords\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "3d555b7f-97a5-465b-b0b8-d51f76c27538",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "ff58634e-c18a-4284-8ca4-38d6b34dc193",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "255c5acd-9a2f-4cf7-9a87-53071287bafa",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "da790f29-5313-407d-b3d6-330635a4593e",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "366feade-90d3-4a2e-939a-5cd633a9a89c",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "95f28226-f48d-4152-8d57-a31736222eea",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "a5f9148a-ecb6-4efb-a95f-a97f9b69f194",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "d7380486-c3c4-4974-95bb-91ee85da6e8d",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "5716f917-fb22-44ed-9ba1-201080196492",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "ac6bf016-bc37-47b7-ab9a-f1d8c1fe32b9",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "718ff8cf-62de-4cb9-a375-69c301346800",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "b3589ad9-890b-4095-8cec-4017bf48deb4",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "86cd8182-5875-483c-b1bf-fd63bb55800f",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "2d43416d-d337-418e-a80d-c4453bf05fb1",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "54c557b7-8670-4d3b-afd4-6787b647328b",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "f03ef2ba-2997-41e4-adf7-ac35c65bd0b6",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "ff4e63c1-8035-4e52-ae20-c2e35db80c0b",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "a000b739-6cf6-49bb-8dc8-1fbe813708a2",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "a23cede0-4287-42a1-bc21-2721644aa7c2",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "ebea3e8e-63fb-47c9-9800-57b2984fea90",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "ccbe8f21-e069-4890-8de1-2137a73ea07c",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "7bcccb3d-ed63-4ddb-8768-ef471d44cabd",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "e994bcbf-2352-47a0-9a9b-857c09659458",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "31a89c90-53c8-452e-a0d9-cc9bd63de1a1",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "da4f8947-8488-4535-ab5b-8996b515a4a0",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "8ff2eaa4-ffd7-460c-b970-ef12734874a6",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "dc6a2bf7-06ed-4de3-b811-928eb53bca9f",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"google-search\",\"segmentationId\":\"keywords\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "50e69c02-3536-421b-8622-5b7129e5bd5d",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "4428121e-18eb-4cd5-911f-dc3a5f983424",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "cb02ab9c-5d10-420c-a525-18a647bdce47",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "c5b2a4f3-7348-4eb9-b880-b5334b7686f9",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-shopping\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "913bfba5-e25d-4af3-a8b3-75ba73d61339",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"google-search\",\"segmentationId\":\"keywords\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "ad83f2c1-3477-4785-8e09-c83e38fd0b01",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "a94877b8-c2a8-4593-88f9-12275b9c943f",
+        "strategy_data": "{\"mediumId\":\"google-ads\",\"objectiveId\":\"conversion\",\"strategyId\":\"google-performance-max\",\"segmentationId\":\"feed-de-productos\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "8fabf135-702e-473b-99f0-02142f98eecc",
+        "strategy_data": "{\"mediumId\":\"tik-tok\",\"objectiveId\":\"conversion\",\"strategyId\":\"tik-tok-conversion\",\"segmentationId\":\"mix-audience\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "f0afa275-6509-41a6-be9e-5883e83bb4f4",
+        "strategy_data": "{\"mediumId\":\"tik-tok\",\"objectiveId\":\"conversion\",\"strategyId\":\"tik-tok-conversion\",\"segmentationId\":\"mix-audience\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "b8e7e321-3bb7-4c16-a278-65a7f7c05742",
+        "strategy_data": "{\"mediumId\":\"tik-tok\",\"objectiveId\":\"conversion\",\"strategyId\":\"tik-tok-conversion\",\"segmentationId\":\"mix-audience\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "7e645916-5168-47cd-aa17-68ac51fab0b7",
+        "strategy_data": "{\"mediumId\":\"tik-tok\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"tik-tok-trafico\",\"segmentationId\":\"mix-audience\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "24d3cf0e-32a4-4230-943d-659583974465",
+        "strategy_data": "{\"mediumId\":\"tik-tok\",\"objectiveId\":\"conversion\",\"strategyId\":\"tik-tok-conversion\",\"segmentationId\":\"mix-audience\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "9a749907-2ac7-4dd5-8158-418e7c20a3d4",
+        "strategy_data": "{\"mediumId\":\"tik-tok\",\"objectiveId\":\"trafico-al-sitio-web\",\"strategyId\":\"tik-tok-trafico\",\"segmentationId\":\"mix-audience\",\"purchaseTypeId\":\"cpc\"}"
+    },
+    {
+        "id": "f6992df2-1a5c-4650-81b8-16647e1fabc9",
+        "strategy_data": "{\"mediumId\":\"tik-tok\",\"objectiveId\":\"alcance\",\"strategyId\":\"tik-tok-alcance\",\"segmentationId\":\"mix-audience\",\"purchaseTypeId\":\"cpm\"}"
+    }
+]
