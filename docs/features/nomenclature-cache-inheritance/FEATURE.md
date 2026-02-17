@@ -100,3 +100,96 @@ Lo mismo aplica en edit: si elimino una estrategia y luego la re-agrego, el back
   - UI para visualizar o editar el cache manualmente
   - Cambios en el path de edit (ya funciona via BD)
   - Limpieza de entries del cache
+
+---
+
+## Diseno Tecnico
+
+### Analisis del codigo existente
+
+**Estado actual del cache:**
+- Columna `strategyNomenclatureCache Json?` ya existe en Prisma schema (`CampaignGroup`)
+- Backend lo lee/escribe en `campaign-groups.service.ts` (Step 7 linea 670, update path linea 1788)
+- `clone-helpers.ts:169` lo copia durante clonacion backend-side
+- **NO** esta expuesto en GraphQL type (`campaign-group.type.ts`)
+- **NO** esta aceptado en GraphQL input (`create-campaign-group.input.ts`)
+- **NO** esta presente en ningun archivo del frontend
+
+**Flujo de clone actual (via frontend):**
+1. `useCampaignById` → query `GET_CAMPAIGN_GROUP` (no incluye cache)
+2. `transformCampaignToWizardData` → mapea datos al wizard (no conoce cache)
+3. `transformWizardDataToMutationInput` → arma el DTO para mutation (no incluye cache)
+4. `getCreateCampaignGroupMutation` → ejecuta mutation `createCampaignGroup` (no envia cache)
+5. Resolver arma `createDto` y llama `service.create()` (cache no llega)
+6. Service lee cache de BD via `updatedResult.strategyNomenclatureCache` → esta vacio para campanas nuevas
+
+### Cambios por capa
+
+#### 1. Backend GraphQL Type (output)
+
+**Archivo**: `retail-media-service/src/graphql/types/campaign-group.type.ts`
+
+Agregar campo `strategyNomenclatureCache` como `GraphQLJSON` nullable. Este campo ya existe en el Prisma model, solo falta exponerlo en el type de GraphQL.
+
+#### 2. Backend GraphQL Mapper
+
+**Archivo**: `retail-media-service/src/graphql/mappers/campaign-group.mapper.ts`
+
+Agregar mapeo `strategyNomenclatureCache: campaign.strategyNomenclatureCache ?? undefined` en el metodo `toGraphQL`.
+
+#### 3. Backend GraphQL Input (create)
+
+**Archivo**: `retail-media-service/src/graphql/inputs/create-campaign-group.input.ts`
+
+Agregar campo opcional `strategyNomenclatureCache` como `GraphQLJSON` nullable al `CampaignGroupInputType`.
+
+#### 4. Backend Resolver
+
+**Archivo**: `retail-media-service/src/graphql/resolvers/campaign-groups.resolver.ts`
+
+Pasar `strategyNomenclatureCache` del input al `createDto` (~linea 1130).
+
+#### 5. Backend Service (path de creacion)
+
+**Archivo**: `retail-media-service/src/campaign-management/services/campaign-groups.service.ts`
+
+En Step 7 (~linea 670), en vez de leer solo `updatedResult.strategyNomenclatureCache`, hacer merge con el cache heredado del DTO:
+```
+const inheritedCache = (dto.strategyNomenclatureCache as Record<string, string>) || {};
+const dbCache = (updatedResult.strategyNomenclatureCache as Record<string, string>) || {};
+const strategyCache = { ...inheritedCache, ...dbCache };
+```
+
+Tambien en `resolveStrategyNomenclature` (~linea 1788), incluir el cache heredado del DTO como base.
+
+#### 6. Frontend Query
+
+**Archivo**: `retail-media-ui/app/lib/graphql/campaign-groups/queries.ts`
+
+Agregar `strategyNomenclatureCache` a la query `GET_CAMPAIGN_GROUP` (a nivel de campaign group, no de services).
+
+#### 7. Frontend Clone Transform
+
+**Archivo**: `retail-media-ui/app/campaign-groups/[campaignId]/clone/transformCloneData.ts`
+
+Preservar `strategyNomenclatureCache` del campaign en el wizardData:
+```
+wizardData.strategyNomenclatureCache = campaign.strategyNomenclatureCache || undefined;
+```
+
+#### 8. Frontend Mutation Transform
+
+**Archivo**: `retail-media-ui/app/components/Wizard/utils/transformToMutationInput.ts`
+
+Pasar `strategyNomenclatureCache` del wizardData al input de la mutation:
+```
+...(wizardData.strategyNomenclatureCache && { strategyNomenclatureCache: wizardData.strategyNomenclatureCache }),
+```
+
+### Modelo de datos
+
+No requiere cambios en Prisma schema. La columna `strategyNomenclatureCache` ya existe.
+
+### APIs
+
+No requiere resolvers custom. Solo se extiende el type/input existente.
