@@ -29,35 +29,35 @@
   - Verificacion: documentos creados y revisados
 
 ### Paso 2 -- Backend: Service Type en seeder
-- [ ] Agregar `{ typeCode: 'HOME_POPUP', typeName: 'Home Popup', description: 'Popup publicitario en homepage', hasBudgetField: false }` al seeder
+- [x] Agregar `{ typeCode: 'HOME_POPUP', typeName: 'Home Popup', description: 'Popup publicitario en homepage', hasBudgetField: false }` al seeder
   - Archivos: `retail-media-service/prisma/seeders/service-type.seeder.ts`
   - Depende de: nada
   - Verificacion: `npx prisma db seed` ejecuta sin errores, ServiceType HOME_POPUP existe en BD
 
 ### Paso 3 -- Backend: GraphQL Input Type
-- [ ] Crear `HomePopupFormInput` con campos: `serviceType`, `startDate`, `endDate`, `startHour` (default 9), `endHour` (default 9), `redirectLink`, `desktopImageLink`, `mobileImageLink`
-- [ ] Agregar `homePopupEnabled?: boolean` y `homePopupForm?: HomePopupFormInput` a `CreateCampaignGroupInput`
+- [x] Crear `HomePopupFormInput` con campos: `serviceType`, `startDate`, `endDate`, `startHour` (default 9), `endHour` (default 9), `redirectLink`, `desktopImageLink`, `mobileImageLink`
+- [x] Agregar `homePopupEnabled?: boolean` y `homePopupForm?: HomePopupFormInput` a `CreateCampaignGroupInput`
   - Archivos: `retail-media-service/src/graphql/inputs/home-popup-form.input.ts` (NUEVO), `retail-media-service/src/graphql/inputs/create-campaign-group.input.ts`
   - Depende de: nada
   - Verificacion: TypeScript compila, schema GraphQL incluye los nuevos campos
 
 ### Paso 4 -- Backend: VAS Popup Service (CRUD completo)
-- [ ] Crear `VasPopupService` (NestJS injectable, patron OsmosService):
+- [x] Crear `VasPopupService` (NestJS injectable, patron OsmosService):
   - `getToken()`: POST a auth URL con Basic Auth + CF Access headers, extrae key FACL
   - `createPopup(serviceId, ads)`: POST a VAS popup URL con Bearer token, incluye `id: serviceId`
   - `updatePopup(serviceId, ads)`: PUT a VAS popup URL `/{serviceId}` con Bearer token
   - `deletePopup(serviceId)`: DELETE a VAS popup URL `/{serviceId}` con Bearer token
   - `buildAdsPayload(form)`: Construye array de ads con logica de un elemento por dia
   - `implementPopup(serviceId, form)`: Orquesta getToken + buildAdsPayload + createPopup
-- [ ] Agregar variables de entorno a `.env.example` y `src/config/configuration.ts`:
+- [x] Agregar variables de entorno a `.env.example` y `src/config/configuration.ts`:
   - `VAS_POPUP_AUTH_URL`, `VAS_POPUP_API_URL`, `VAS_POPUP_BASIC_AUTH`, `VAS_POPUP_CF_CLIENT_ID`, `VAS_POPUP_CF_CLIENT_SECRET`, `VAS_POPUP_TOKEN_KEY`
-- [ ] Registrar `VasPopupService` en `media-services.module.ts`
+- [x] Registrar `VasPopupService` en `media-services.module.ts`
   - Archivos: `retail-media-service/src/media-services/services/vas-popup.service.ts` (NUEVO), `retail-media-service/src/config/configuration.ts`, `retail-media-service/.env.example`, `retail-media-service/src/media-services/media-services.module.ts`
   - Depende de: nada
   - Verificacion: servicio se instancia correctamente, TypeScript compila
 
 ### Paso 5 -- Backend: Tests unitarios de buildAdsPayload (100% coverage)
-- [ ] Crear tests para `buildAdsPayload` cubriendo todos los casos:
+- [x] Crear tests para `buildAdsPayload` cubriendo todos los casos:
   - Campana de 1 dia (mismo dia inicio y fin)
   - Campana de 2 dias
   - Campana de 3+ dias (dias intermedios con hora 0-23)
@@ -74,14 +74,14 @@
   - Verificacion: `npm test -- --testPathPattern=vas-popup` pasa, coverage 100% en buildAdsPayload
 
 ### Paso 6 -- Backend: Integrar en flujo de creacion
-- [ ] En `campaign-groups.service.ts` STEP 4, agregar bloque para `homePopupEnabled`:
+- [x] En `campaign-groups.service.ts` STEP 4, agregar bloque para `homePopupEnabled`:
   ```typescript
   if (dto.homePopupEnabled && dto.homePopupForm) {
     const serviceInfo = await this.createServiceRecord(tx, campaignGroup.id, dto.homePopupForm, ...);
     createdServices.push(serviceInfo);
   }
   ```
-- [ ] Despues de la transaccion, ejecutar asincrono con transicion a IMPLEMENTED:
+- [x] Despues de la transaccion, ejecutar asincrono con transicion a IMPLEMENTED:
   ```typescript
   if (dto.homePopupEnabled && dto.homePopupForm) {
     this.vasPopupService.implementPopup(serviceId, dto.homePopupForm)
@@ -89,8 +89,8 @@
       .catch(err => this.logger.error(`Failed to implement Home Popup: ${err.message}`));
   }
   ```
-- [ ] Inyectar `VasPopupService` en el constructor de `CampaignGroupsService`
-- [ ] Crear mutation/endpoint `retryHomePopupImplementation(serviceId)`:
+- [x] Inyectar `VasPopupService` en el constructor de `CampaignGroupsService`
+- [x] Crear mutation/endpoint `retryHomePopupImplementation(serviceId)`:
   - Lee los datos del servicio desde BD
   - Reintenta getToken + createPopup
   - Si exitoso: transiciona a IMPLEMENTED
@@ -100,38 +100,38 @@
   - Verificacion: crear campana con homePopupEnabled=true crea servicio con typeCode HOME_POPUP y ejecuta llamadas VAS; reintento funciona para servicios no implementados
 
 ### Paso 7 -- Frontend: Service Type + metadata
-- [ ] Agregar `HOME_POPUP = 'homePopup'` al enum `ServiceType`
-- [ ] Agregar `homePopup: boolean` a `ServiceSelection` y `homePopup: false` a `DEFAULT_SERVICE_SELECTION`
-- [ ] Agregar metadata: `{ label: 'Home Popup', description: 'Popup en homepage', order: 9 }`
-- [ ] Agregar al `serviceMap` en `getEnabledServices()`
+- [x] Agregar `HOME_POPUP = 'homePopup'` al enum `ServiceType`
+- [x] Agregar `homePopup: boolean` a `ServiceSelection` y `homePopup: false` a `DEFAULT_SERVICE_SELECTION`
+- [x] Agregar metadata: `{ label: 'Home Popup', description: 'Popup en homepage', order: 9 }`
+- [x] Agregar al `serviceMap` en `getEnabledServices()`
   - Archivos: `retail-media-ui/app/components/Wizard/types/services.ts`
   - Depende de: nada
   - Verificacion: TypeScript compila, Home Popup aparece en lista de servicios del Wizard
 
 ### Paso 8 -- Frontend: Form config + validacion + preview + alert
-- [ ] Crear form config con revelacion progresiva:
+- [x] Crear form config con revelacion progresiva:
   - Grupo 1 (siempre visible): redirectLink, desktopImageLink, mobileImageLink, startDate, startHour
   - Grupo 2 (aparece al llenar inicio): endDate (default: startDate+1), endHour (default: startHour-1 con wrap)
-- [ ] Preview de imagenes: al ingresar URLs, mostrar `<img>` con sufijo aplicado (desktop ?format=webp&width=600, mobile ?format=webp&width=450)
-- [ ] Alert de cache: si startDate+startHour es menos de 1h en el futuro, mostrar alerta informativa
-- [ ] Selector hora fin: labels `01:00`-`24:00`, valores 0-23 (label = valor + 1)
-- [ ] Crear validacion Yup: campos requeridos, endDate >= startDate, URLs validas, imagenes comienzan con `https://images.contentstack.io`
+- [x] Preview de imagenes: al ingresar URLs, mostrar `<img>` con sufijo aplicado (desktop ?format=webp&width=600, mobile ?format=webp&width=450)
+- [x] Alert de cache: si startDate+startHour es menos de 1h en el futuro, mostrar alerta informativa
+- [x] Selector hora fin: labels `01:00`-`24:00`, valores 0-23 (label = valor + 1)
+- [x] Crear validacion Yup: campos requeridos, endDate >= startDate, URLs validas, imagenes comienzan con `https://images.contentstack.io`
   - Archivos: `retail-media-ui/app/components/Wizard/services/homePopup/config.ts` (NUEVO)
   - Depende de: Paso 7
   - Verificacion: formulario renderiza, preview funciona, alert aparece cuando corresponde
 
 ### Paso 9 -- Frontend: Transformer + registro
-- [ ] Crear transformer que mapea los datos del formulario al formato de la mutation GraphQL
-- [ ] Registrar en `SERVICES_MAP` de `services/index.ts`
-- [ ] Registrar step en `serviceStepRegistry.ts`
+- [x] Crear transformer que mapea los datos del formulario al formato de la mutation GraphQL
+- [x] Registrar en `SERVICES_MAP` de `services/index.ts`
+- [x] Registrar step en `serviceStepRegistry.ts`
   - Archivos: `retail-media-ui/app/components/Wizard/services/homePopup/transformer.ts` (NUEVO), `retail-media-ui/app/components/Wizard/services/index.ts`, `retail-media-ui/app/components/Wizard/config/serviceStepRegistry.ts`
   - Depende de: Paso 8
   - Verificacion: seleccionar Home Popup en Wizard muestra el formulario completo
 
 ### Paso 10 -- Frontend: Mutation + filtro Planner + boton reintentar
-- [ ] Agregar `homePopupEnabled` y `homePopupForm` al input de `createCampaignGroup` mutation
-- [ ] Agregar `{ label: "Home Popup", value: "homePopupEnabled" }` a `SERVICE_TYPE_OPTIONS`
-- [ ] Agregar boton "Reintentar implementacion" en la card de la campana en el Planner cuando el servicio Home Popup NO esta en IMPLEMENTED
+- [x] Agregar `homePopupEnabled` y `homePopupForm` al input de `createCampaignGroup` mutation
+- [x] Agregar `{ label: "Home Popup", value: "homePopupEnabled" }` a `SERVICE_TYPE_OPTIONS`
+- [x] Agregar boton "Reintentar implementacion" en la card de la campana en el Planner cuando el servicio Home Popup NO esta en IMPLEMENTED
   - Al presionar: llama a mutation/endpoint que reintenta la llamada create al VAS
   - Archivos: `retail-media-ui/app/lib/graphql/campaign-groups/mutations.ts`, `retail-media-ui/app/components/Planner/constants.ts`, componente de card del Planner (a identificar)
   - Depende de: Paso 3 (GraphQL input debe existir), Paso 6 (endpoint de reintento)
