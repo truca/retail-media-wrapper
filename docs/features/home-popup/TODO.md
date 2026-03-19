@@ -138,7 +138,7 @@
   - Verificacion: mutation incluye campos Home Popup, filtro visible en Planner, boton aparece si servicio no esta IMPLEMENTED
 
 ### Paso 11 -- Backend E2E Test
-- [ ] Crear test E2E mockeando Prisma con `MockPrismaFactory`:
+- [x] Crear test E2E mockeando Prisma con `MockPrismaFactory`:
   - Crear campana con homePopupEnabled + homePopupForm -> servicio tipo HOME_POPUP creado
   - Mock de VAS HTTP calls (getToken + createPopup)
   - Verificar que se construye el payload de ads correctamente
@@ -147,7 +147,7 @@
   - Verificacion: `npm run test:e2e -- --testPathPattern=home-popup` pasa
 
 ### Paso 12 -- Frontend E2E Test (Playwright)
-- [ ] Crear test Playwright:
+- [x] Crear test Playwright:
   1. Navegar al Wizard de creacion de campana
   2. Seleccionar solo Home Popup como servicio
   3. Llenar formulario con datos validos
@@ -158,7 +158,7 @@
   - Verificacion: `npx playwright test e2e/home-popup.spec.ts` pasa
 
 ### Paso 13 -- Script de test
-- [ ] Crear script que:
+- [x] Crear script que:
   1. Levanta PostgreSQL via docker-compose
   2. Ejecuta migraciones y seeds
   3. Inicia el backend (retail-media-service)
